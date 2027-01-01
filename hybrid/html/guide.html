@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>使用文档 | 乐理猫</title>
+<style>
+	:root { color-scheme: light; }
+	* { box-sizing: border-box; }
+	html, body {
+		margin: 0;
+		padding: 0;
+		background: #fff;
+		color: #2c2c2c;
+		font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+		-webkit-text-size-adjust: 100%;
+	}
+	a { color: inherit; text-decoration: none; }
+
+	/* 站点顶栏：汉堡菜单 + 站名 + 搜索 / 夜间图标（按参考图布局） */
+	.site-header {
+		position: sticky;
+		top: 0;
+		z-index: 10;
+		display: flex;
+		align-items: center;
+		gap: 12px;
+		height: 56px;
+		padding: 0 14px;
+		background: rgba(255, 255, 255, 0.96);
+		border-bottom: 1px solid #eee;
+	}
+	.site-header .menu-btn,
+	.site-header .icon-btn {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		width: 36px;
+		height: 36px;
+		border-radius: 50%;
+		color: #444;
+		flex-shrink: 0;
+	}
+	.site-title {
+		flex: 1;
+		min-width: 0;
+		font-size: 19px;
+		font-weight: 600;
+		line-height: 1.3;
+		color: #222;
+		letter-spacing: 0.01em;
+	}
+	.site-header svg { display: block; }
+
+	/* 正文容器 */
+	.wrap {
+		max-width: 760px;
+		margin: 0 auto;
+		padding: 18px 22px 64px;
+	}
+
+	/* 一级标题：如「快速入门」 */
+	.page-title {
+		margin: 6px 0 18px;
+		font-size: 30px;
+		font-weight: 600;
+		line-height: 1.3;
+		color: #222;
+		letter-spacing: 0.01em;
+	}
+
+	/* 二级标题：大号粗体 + 下方细分隔线（按参考图） */
+	.sec-title {
+		margin: 40px 0 16px;
+		padding-bottom: 10px;
+		border-bottom: 1px solid #eee;
+		font-size: 25px;
+		font-weight: 600;
+		line-height: 1.35;
+		color: #222;
+		letter-spacing: 0.01em;
+	}
+
+	p {
+		margin: 0 0 16px;
+		font-size: 17px;
+		line-height: 1.85;
+		color: #333;
+		word-break: break-word;
+	}
+	strong { font-weight: 600; color: #222; }
+
+	/* 配图：圆角、细边、轻投影 */
+	figure {
+		margin: 18px 0 26px;
+	}
+	figure img {
+		display: block;
+		width: 100%;
+		height: auto;
+		border-radius: 10px;
+		border: 1px solid #eee;
+		box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+	}
+	figcaption {
+		margin-top: 8px;
+		font-size: 13px;
+		line-height: 1.6;
+		color: #999;
+		text-align: center;
+	}
+
+	.tip {
+		margin: 18px 0;
+		padding: 12px 14px;
+		background: #f5f7fa;
+		border-left: 4px solid #5b9bd5;
+		border-radius: 2px;
+		font-size: 15px;
+		line-height: 1.7;
+		color: #555;
+	}
+	.tip b { color: #4a90e2; font-weight: 600; }
+</style>
+</head>
+<body>
+	<!-- 站点顶栏 -->
+	<header class="site-header">
+		<span class="menu-btn" aria-label="菜单">
+			<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#444" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+		</span>
+		<span class="site-title">乐理猫</span>
+		<span class="icon-btn" aria-label="搜索">
+			<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#555" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+		</span>
+		<span class="icon-btn" aria-label="夜间模式">
+			<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#555" stroke-width="2" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/></svg>
+		</span>
+	</header>
+
+	<main class="wrap">
+		<h1 class="page-title">快速入门</h1>
+		<p>乐理猫是一款面向音乐初学者的乐理学习与音乐辅助工具，集识谱练习、听音训练、节奏训练与常用音乐工具于一体。打开 App 后首先看到的是首页：顶部显示头像、昵称、等级与私信入口，下方依次是 MIDI 键盘卡片、学习数据、常用工具与推荐内容，底部为五项导航栏。</p>
+		<figure>
+			<img src="img/home.png" alt="首页">
+			<figcaption>首页：学习数据、常用工具与推荐</figcaption>
+		</figure>
+
+		<h2 class="sec-title">滑动切换与侧边栏</h2>
+		<p>在首页、练习、工具箱、我的四个页面之间，可以直接<strong>左右滑动屏幕</strong>切换页面；底部导航栏同样支持点击切换，也可以按住高亮条左右拖动，松手后会吸附到最近的页面。</p>
+		<p>在首页<strong>向右滑动</strong>，或者点击左上角的头像区域，可以滑出侧边栏。侧边栏顶部可切换主题（日间 / 深夜 / 奶牛猫）与退出 App，下面依次是账号与安全、云处理、存储、分享、使用文档、开发者模式、设置与关于。侧边栏打开后，<strong>向左滑动</strong>或点击右侧空白处即可收起。</p>
+		<figure>
+			<img src="img/sidebar.png" alt="侧边栏">
+			<figcaption>侧边栏：主题切换、账号与安全、设置、关于等</figcaption>
+		</figure>
+
+		<h2 class="sec-title">练习</h2>
+		<p>底部导航第二项「练习」汇总了你的练习统计与练习入口：练习数量、练习场次与准确率会随着练习自动累计。</p>
+		<p><strong>单音练习</strong>：根据五线谱上的音符选择对应的音名，卡片右侧的齿轮可进入单音练习配置。<strong>错题本</strong>：集中回顾做错的题目，标题旁的绿色数字为待复习数量。<strong>自定义练习</strong>：自由选择练习范围与方式。<strong>听音训练</strong>：根据播放的音频识别音符。</p>
+		<figure>
+			<img src="img/practice.png" alt="练习页">
+			<figcaption>练习：统计卡片与四个练习入口</figcaption>
+		</figure>
+
+		<h2 class="sec-title">工具箱</h2>
+		<p>「工具箱」提供六个常用音乐工具：<strong>基本乐理</strong>（基础乐理知识查询与交互式学习）、<strong>节拍器</strong>（可调节速度，辅助练习）、<strong>音符字典</strong>（查询音符的名称、外观和用法）、<strong>节奏训练</strong>（互动式节奏练习与节奏型识别）、<strong>音程计算器</strong>（计算两个音符之间的音程关系）以及<strong>空白五线谱</strong>（生成、打印和分享各类空白五线谱）。点击任意工具卡片即可进入。</p>
+		<figure>
+			<img src="img/toolbox.png" alt="工具箱">
+			<figcaption>工具箱：六个常用工具</figcaption>
+		</figure>
+
+		<h2 class="sec-title">我的</h2>
+		<p>「我的」页展示个人资料卡：头像、昵称、成长值与等级；点击头像可以更换头像并挑选头像挂件。下方「学习记录」展示最近 14 天的学习情况，以及连续学习天数与本周完成率，坚持练习就能看到变化。</p>
+		<figure>
+			<img src="img/mine.png" alt="我的">
+			<figcaption>我的：个人资料卡与最近 14 天学习情况</figcaption>
+		</figure>
+
+		<h2 class="sec-title">设置</h2>
+		<p>从侧边栏进入「设置」，可以管理三类全局选项：</p>
+		<p><strong>通知与提醒</strong>：练习提醒、打卡提醒与免打扰时段，到点且不在免打扰时段内时会在打开 App 或回到前台时提醒，每天每种只提醒一次。<strong>音频输出</strong>：输出设备、缓冲大小与延迟校准。<strong>判定与校准</strong>：触控延迟补偿与判定灵敏度，其中音频与判定设置作用于节奏训练。</p>
+		<figure>
+			<img src="img/settings.png" alt="设置">
+			<figcaption>设置：通知与提醒、音频输出、判定与校准</figcaption>
+		</figure>
+
+		<h2 class="sec-title">更新记录</h2>
+		<p>想了解每个版本的改动，可以在侧边栏进入「关于」，点击「更新文档」查看更新记录；「使用文档」随时可以回到本页面。</p>
+
+		<div class="tip">
+			<b>小提示：</b>更多设置项与功能正在逐步开放，遇到问题可通过「关于 → 联系邮箱」反馈。
+		</div>
+	</main>
+</body>
+</html>
