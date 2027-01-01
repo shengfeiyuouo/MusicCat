@@ -1,0 +1,228 @@
+{
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "乐理猫"
+			}
+		},
+		{
+			"path": "pages/single-note/single-note",
+			"style": {
+				"navigationBarTitleText": "单音练习"
+			}
+		},
+		{
+			"path": "pages/note-groups/note-groups",
+			"style": {
+				"navigationBarTitleText": "单音练习"
+			}
+		},
+		{
+			"path": "pages/note-practice/note-practice",
+			"style": {
+				"navigationBarTitleText": "单音练习"
+			}
+		},
+		{
+			"path": "pages/custom-practice/custom-practice",
+			"style": {
+				"navigationBarTitleText": "自定义练习"
+			}
+		},
+		{
+			"path": "pages/practice-result/practice-result",
+			"style": {
+				"navigationBarTitleText": "练习结果"
+			}
+		},
+		{
+			"path": "pages/wrong-book/wrong-book",
+			"style": {
+				"navigationBarTitleText": "错题本练习"
+			}
+		},
+		{
+			"path": "pages/metronome/metronome",
+			"style": {
+				"navigationBarTitleText": "节拍器"
+			}
+		},
+		{
+			"path": "pages/single-config/single-config",
+			"style": {
+				"navigationBarTitleText": "单音练习配置"
+			}
+		},
+		{
+			"path": "pages/listen-config/listen-config",
+			"style": {
+				"navigationBarTitleText": "听音练习设置"
+			}
+		},
+		{
+			"path": "pages/listen-practice/listen-practice",
+			"style": {
+				"navigationBarTitleText": "听音训练"
+			}
+		},
+		{
+			"path": "pages/note-dict/note-dict",
+			"style": {
+				"navigationBarTitleText": "音符字典"
+			}
+		},
+		{
+			"path": "pages/staff-paper/staff-paper",
+			"style": {
+				"navigationBarTitleText": "空白五线谱"
+			}
+		},
+		{
+			"path": "pages/rhythm/rhythm",
+			"style": {
+				"navigationBarTitleText": "节奏训练"
+			}
+		},
+		{
+			"path": "pages/interval-calc/interval-calc",
+			"style": {
+				"navigationBarTitleText": "音程计算器"
+			}
+		},
+		{
+			"path": "pages/theory/theory",
+			"style": {
+				"navigationBarTitleText": "基本乐理"
+			}
+		},
+		{
+			"path": "pages/storage/storage",
+			"style": {
+				"navigationBarTitleText": "存储"
+			}
+		},
+		{
+			"path": "pages/about/about",
+			"style": {
+				"navigationBarTitleText": "关于"
+			}
+		},
+		{
+			"path": "pages/account/account",
+			"style": {
+				"navigationBarTitleText": "账号与安全"
+			}
+		},
+		{
+			"path": "pages/profile/profile",
+			"style": {
+				"navigationBarTitleText": "修改资料"
+			}
+		},
+		{
+			"path": "pages/dressup/dressup",
+			"style": {
+				"navigationBarTitleText": "个性装扮"
+			}
+		},
+		{
+			"path": "pages/dev-mode/dev-mode",
+			"style": {
+				"navigationBarTitleText": "开发者模式"
+			}
+		},
+		{
+			"path": "pages/dev-test/dev-test",
+			"style": {
+				"navigationBarTitleText": "测试"
+			}
+		},
+		{
+			"path": "pages/settings/settings",
+			"style": {
+				"navigationBarTitleText": "设置"
+			}
+		},
+		{
+			"path": "pages/settings/notify",
+			"style": {
+				"navigationBarTitleText": "通知与提醒"
+			}
+		},
+		{
+			"path": "pages/settings/audio",
+			"style": {
+				"navigationBarTitleText": "音频输出"
+			}
+		},
+		{
+			"path": "pages/settings/calib",
+			"style": {
+				"navigationBarTitleText": "判定与校准"
+			}
+		},
+		{
+			"path": "pages/midi/devices",
+			"style": {
+				"navigationBarTitleText": "MIDI设备管理"
+			}
+		},
+		{
+			"path": "pages/midi/debug",
+			"style": {
+				"navigationBarTitleText": "MIDI调试"
+			}
+		},
+		{
+			"path": "pages/messages/messages",
+			"style": {
+				"navigationBarTitleText": "消息"
+			}
+		},
+		{
+			"path": "pages/messages/chat",
+			"style": {
+				"navigationBarTitleText": "私信",
+				"app-plus": {
+					"softinputMode": "adjustResize"
+				}
+			}
+		},
+		{
+			"path": "pages/doc/doc",
+			"style": {
+				"navigationBarTitleText": "更新记录 | 乐理猫",
+				"navigationStyle": "default",
+				"navigationBarBackgroundColor": "#2f2f2f",
+				"navigationBarTextStyle": "white",
+				"app-plus": {
+					"titleNView": {
+						"backgroundColor": "#2f2f2f",
+						"titleColor": "#ffffff",
+						"autoBackButton": true,
+						"backButton": {
+							"color": "#ffffff"
+						}
+					}
+				}
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "乐理猫",
+		"navigationBarBackgroundColor": "#f7f2e7",
+		"backgroundColor": "#f7f2e7",
+		"navigationStyle": "custom",
+		"app-plus": {
+			"background": "#f7f2e7",
+			"titleNView": false,
+			"bounce": "none",
+			"scrollIndicator": "none",
+			"animationType": "slide-in-right",
+			"animationDuration": 300
+		}
+	},
+	"uniIdRouter": {}
+}
